@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ocean View Hotel - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-container home-bg">
+    <nav>
+        <div class="mobile-menu-icon" id="hamburger"></div>
+        <ul class="nav-links" id="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="book.html">Book</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <main>
+        <div class="home-content">
+            <h1 class="main-title">Ocean View Hotel</h1>
+            <p class="hero-sub">Welcome to our luxury hotel!</p>
+            <p class="hero-sub">Best views and cozy rooms.</p>
+        </div>
+    </main>
+    <footer>
+        <p>© 2026 Ocean View Hotel. Designed by Diana Fostiak</p>
+    </footer>
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

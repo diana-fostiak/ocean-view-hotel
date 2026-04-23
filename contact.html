@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Ocean View Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-container">
+    <nav>
+        <div class="mobile-menu-icon" id="hamburger"></div>
+        <ul class="nav-links" id="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="book.html">Book</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <main>
+        <div class="contact-info">
+            <h2 style="font-size: 28px; margin-bottom: 10px; color: white; text-shadow: 1px 1px 2px black;">Contact us</h2>
+            <p style="font-size: 22px; color: white;">info@oceanviewhotel.se</p>
+            <p style="font-size: 22px; color: white;">Phone: 0700123456</p>
+            <h2 style="font-size: 28px; margin-top: 30px; margin-bottom: 10px; color: white; text-shadow: 1px 1px 2px black;">Find us</h2>
+            <div class="map-container">
+                <iframe 
+                    src="https://maps.google.com/maps?q=Ocean%20View%20Hotel&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>© 2026 Ocean View Hotel. Designed by Diana Fostiak</p>
+    </footer>
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

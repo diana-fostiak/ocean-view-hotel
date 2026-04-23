@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms - Ocean View Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-container">
+    <nav>
+        <div class="mobile-menu-icon" id="hamburger"></div>
+        <ul class="nav-links" id="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="book.html">Book</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h2 style="color: white; margin-bottom: 20px; text-shadow: 1px 1px 3px black;">Explore our luxury rooms</h2>
+        <div class="rooms-grid">
+            <div class="room-card">
+                <img src="img/room1.webp" alt="Standard Room">
+                <h3>Standard Room</h3>
+                <p>Cozy comfort with ocean view.</p>
+            </div>
+            <div class="room-card">
+                <img src="img/room2.webp" alt="Double Room">
+                <h3>Double Room</h3>
+                <p>Spacious balcony and king size bed.</p>
+            </div>
+            <div class="room-card">
+                <img src="img/room3.webp" alt="Family Room">
+                <h3>Family Room</h3>
+                <p>Direct access to pool and patio.</p>
+            </div>
+            <div class="room-card">
+                <img src="img/room4.webp" alt="Superior Room">
+                <h3>Superior Room</h3>
+                <p>Terrace and king size bed.</p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>© 2026 Ocean View Hotel. Designed by Diana Fostiak</p>
+    </footer>
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
